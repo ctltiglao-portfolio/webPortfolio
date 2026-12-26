@@ -13,7 +13,7 @@ const projects = [
         image: "/parkgo.png",
         description: "Rewrote the ParkGo parking guest mobile application from native language to cross-platform framework, improving maintainability and reducing the effort required to support multiple platforms.\nDesigned and developed a dynamic parking slot visualization that adapts to the actual parking environment, supporting different layouts. The system provides a more realistic and intuitive representation of available parking spaces based on their physical arrangement.\nModified and extended existing APIs to support application requirements and parking-related features.",
         company: "STRIDE Consulting, Inc.",
-        start: "Mar 2025",
+        start: "Mar 2026",
         end: "Jun 2026",
         tags: [
             "Flutter",
@@ -32,7 +32,7 @@ const projects = [
         image: "/vinta.png",
         description: "Rewrote the VINTA Ferry mobile application from native language to cross-platform framework, improving maintainability and reducing the effort required to support multiple platforms.\nDesigned and developed a cinema-style seat selection that allows passengers to select multiple seats and assign each seat to specific passenger, making group bookings and passenger management more intuitive and organized.\nModified and extended existing APIs to support mobile application functionality.",
         company: "VINTATECH",
-        start: "Jul 2025",
+        start: "Jul 2026",
         end: "Oct 2026",
         tags: [
             "Flutter",
@@ -72,7 +72,7 @@ const projects = [
         image: "/ttds.png",
         description: "Developed and designed an Android mobile application to record the travel time and cause of delay in N1 and Nautical Highway in the Philippines to reduce travel time, and improved road network quality and safety.\nBuilt a web page that will convert the PDF file to SQL database that will be use by the mobile application for travel time and delay survey.",
         company: "Department of Public Works and Highways | DJMV Management Consultancy, Inc.",
-        start: "Mar 2026",
+        start: "Mar 2025",
         end: "Oct 2026",
         tags: [
             "Android Studio",
@@ -90,8 +90,8 @@ const projects = [
         image: "/parasol.png",
         description: "Developed a cross-platform mobile application for SafeTravelPH, providing real-time transit monitoring and eco-driving assistance for commuters, drivers, and transport planners. Implemented features for vehicle location tracking, occupancy monitoring, travel time analysis, and commuter feedback to support data-driven transportation planning and promote safer, more fuel-efficient driving.",
         company: "SafeTravelPH Mobility Innovations Organizations, Inc.",
-        start: "Mar 2026",
-        end: "Oct 2026",
+        start: "Sep 2024",
+        end: "Apr 2025",
         tags: [
             "React Native",
             "Tailwind CSS",
@@ -164,7 +164,7 @@ export default function Project() {
             
             <button
                 className="view-more"
-                onClick={() => window.open("/ctltiglao_cv.pdf", "_blank")}
+                onClick={() => window.open("/ctltiglao.pdf", "_blank")}
             >
                 <MoveRight size={18} /> {projectString.viewMore}
             </button>

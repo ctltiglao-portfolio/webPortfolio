@@ -157,8 +157,8 @@ export default function Sidebar() {
                 className="resume"
                 onClick={() => {
                     const link = document.createElement("a");
-                    link.href = "/ctltiglao_cv.pdf";
-                    link.download = "ctltiglao_cv.pdf";
+                    link.href = "/ctltiglao.pdf";
+                    link.download = "ctltiglao.pdf";
                     document.body.appendChild(link);
                     link.click();
                     document.body.removeChild(link);
